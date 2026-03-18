@@ -21,7 +21,7 @@ body {
     padding: 24px;
     background-color: #F0E8C2;
     border-radius: 24px;
-    margin: 48px auto;
+    margin: 48px auto 28px;
 }
 
 img{
@@ -60,4 +60,10 @@ h1, h2 {
 
 ul {
     padding-left: 12px;
+}
+
+footer {
+    color: #ffffff;
+    text-align: center;
+    padding-bottom: 48px;
 }
