@@ -1,3 +1,10 @@
+:root {
+    font-family: "Alice", serif;
+    line-height: 150%;
+    color: #573A37;
+}
+
+
 body {
     background-image: url(assets/chocolate-cupcakes-FT-RECIPE0525-6d2d495be65e40a39c6f42da46a228ac.png);
     background-size: cover;
@@ -16,4 +23,17 @@ img{
     border-radius: 16px;
     height: 400px;
     width: 752px;
+}
+
+h1 {
+    line-height: 140%;
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h1, h2 {
+    color: #291B1A
 }
