@@ -1,3 +1,17 @@
+body {
+    background-image: url(assets/chocolate-cupcakes-FT-RECIPE0525-6d2d495be65e40a39c6f42da46a228ac.png);
+    background-size: cover;
+}
+
+#page {
+    box-sizing: border-box;
+    width: 800px;
+    padding: 24px;
+    background-color: #F0E8C2;
+    border-radius: 24px;
+    margin: 48px auto;
+}
+
 img{
     border-radius: 16px;
     height: 400px;
